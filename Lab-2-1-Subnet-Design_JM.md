@@ -14,12 +14,14 @@ The last mode to be discussed is: Interface Configuration. This can mode can onl
 This mode provides the user ability to config parameters for the routers ethernet and serial interfaces if applicable. 
 
 # Commands to create VLANS on switch:
-First the switch's VLAN database must be populated with the appropriate VLAN #'s and names. The commands to create a VLAN on a switch are below: 
-
+The commands to create a VLAN and add it to the VLAN database on a switch are below: 
+Issue the "Configure Terminal," to access global config mode
+After enter 'vlan <number>' (Number being the # ID you want coorelated with the VLAN name) 
+Then type, 'vlan <name>' (name being the desired ASCII identification for this VLAN).
 # Setting access and trunk ports on switch: 
-
+To set access and trunk ports on a switch, a user must open up the GUI specific to the system desired to be edited. Once the GUI is opened, navigate to the 'config' tab. Once in the configuration tab for the target system, click an interface you want to alter. On the left side of the interface panel, there will be a dropdown, typically with Access mode set as it is default. To change this simply click on this dropdown and select, 'Trunk' or 'Access'.
 # Configure interfaces in "ranges": 
-To configure an multiple interfaces efficiently/effectively a user can utilize: 
+To configure multiple interfaces efficiently/effectively a user can utilize: 
 (config)interface range FastEthernet 0/x-y (x-y being the desired ports to be set to VLANs)(let's you configure multiple ports at one time)
 Followed by: 
 (config-if-range)switchport access vlan x (x being the desired VLAN target) (defines the vlan for all ports in the range)
