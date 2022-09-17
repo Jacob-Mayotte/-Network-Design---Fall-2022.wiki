@@ -12,4 +12,4 @@ Assigning ip helper addresses:
 To get DHCP broadcast from user VLANs to the DHCP server: 
 On the router that is controlling/home to the VLAN database navigate to CLI. With the prompt; 'config t' type in the interface vlan x (x being the specific VLAN desired to be edited). 
 Use the command: "ip helper-address" followed by the DHCP server's address. 
-Repeat this until each vlan is correlated to the DHCP server. 
+Repeat this until each vlan is configured to the DHCP server. 
