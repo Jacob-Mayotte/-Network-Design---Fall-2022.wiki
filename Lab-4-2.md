@@ -30,4 +30,7 @@ I then created different boundaries using text fields and lines. Followed by pop
 I then configured the Fast Ethernet ports 1 & 2 as trunk ports. This allowed for VLAN communicate between the core switches. 
 
 2. Configure North-Core Switch: 
-- Add the VLANs to the database. Navigate to the appropriate tab in PT and add the VLAN names and ID's (Same as you did for the Hospital Router). Go to the CLI and add the ip addresses and subnets for the different VLAN's. 
+- Add the VLANs to the database. Navigate to the appropriate tab in PT and add the VLAN names and ID's (Same as you did for the Hospital Router). Go to the CLI and add the ip addresses and subnets for the different VLAN's. I used port 1 as a trunk port to be able to communicate with the router, then I connected the switch to the router with a copper crossover cable. I used port 0/2 as a trunk port to connect to the edge switch. 
+
+3. Configure North Wing Edge Switch: 
+- I designated port 18 as a trunk port
