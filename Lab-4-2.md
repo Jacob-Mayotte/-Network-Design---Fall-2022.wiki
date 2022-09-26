@@ -22,10 +22,12 @@ I then created different boundaries using text fields and lines. Followed by pop
 - Enable Routing (run ip routing in the CLI)
 - Add VLANs to Router (Navigate to the VLAN database and add the VLAN Id's and names)
 - Add IP addresses to VLAN interfaces: 
-`ip routing 
-enable 
-int vlan 100 (number changes each time for the different VLAN's)
-ip address 10.23.0.1 255.255.255.0 (IP and subnet changes each time)
-no shutdown (DO not forget this as it activates the subnet.)'
+- ip routing 
+- enable 
+- int vlan 100 (number changes each time for the different VLAN's)
+- ip address 10.23.0.1 255.255.255.0 (IP and subnet changes each time)
+- no shutdown (DO not forget this as it activates the subnet.)'
 I then configured the Fast Ethernet ports 1 & 2 as trunk ports. This allowed for VLAN communicate between the core switches. 
 
+2. Configure North-Core Switch: 
+- Add the VLANs to the database. Navigate to the appropriate tab in PT and add the VLAN names and ID's (Same as you did for the Hospital Router). Go to the CLI and add the ip addresses and subnets for the different VLAN's. 
