@@ -62,6 +62,7 @@ To verify PAT, go to R1 and use this
 - show ip nat translations command.  
 It show how TCP ports are used to track connections in the  NAT Table :
 - R1#show ip nat translations
+
 Pro    |Inside global     |Inside local      |Outside local     |Outside global
 - icmp |30.0.0.120:1      |192.168.0.7:1     |20.0.0.2:1        |20.0.0.2:1
 - icmp |30.0.0.120:2      |192.168.0.7:2     |20.0.0.2:2        |20.0.0.2:2
