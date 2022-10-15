@@ -43,5 +43,19 @@ From the PCs, test connectivity by pinging the router address of 20.0.0.1 and 30
 
 As you have seen in the configuration, there is no direct route to 10.0.0.2 from the 30.0.0.0/8 network. So the PCs cannot reach it - test with ping and it should fail.
 
+### Configure Static NAT on Router1
 
-### commands for static NAT with example
+1. Define "Inside" and "Outside" on your NAT interfaces:
+- R1(config)#interface fastEthernet 0/0
+- R1(config-if)#ip nat inside
+- R1(config-if)#exit
+- R1(config)#interface serial 0/0/0
+- R1(config-if)#ip nat outside
+- R1(config-if)#exit
+
+2. Create the Static Rule:
+- R1(config)#ip nat inside source static 10.0.0.2 50.0.0.1
+
+To ensure these changes took effect, ping the web server utilizing the NAT address (50.0.0.1)
+
+Navigate to one of the three PCs and open up the web page of 50.0.0.1
